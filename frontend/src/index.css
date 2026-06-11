@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased;
+  }
+}
+
+@layer components {
+  .board-row-green {
+    @apply bg-board-green/40 border-l-4 border-l-emerald-500;
+  }
+  .board-row-yellow {
+    @apply bg-board-yellow/40 border-l-4 border-l-yellow-400;
+  }
+  .board-row-orange {
+    @apply bg-board-orange/40 border-l-4 border-l-orange-500;
+  }
+  .board-row-red {
+    @apply bg-board-red/50 border-l-4 border-l-red-500 animate-blink-slow;
+  }
+  .board-row-blue {
+    @apply bg-board-blue/40 border-l-4 border-l-blue-400;
+  }
+  .board-row-default {
+    @apply bg-board-panel/60 border-l-4 border-l-board-border;
+  }
+  .kpi-card {
+    @apply bg-board-panel border border-board-border rounded-lg p-4 text-center;
+  }
+  .btn-primary {
+    @apply bg-board-accent text-board-bg font-display font-semibold px-4 py-2 rounded
+           hover:bg-yellow-400 transition-colors disabled:opacity-50;
+  }
+  .btn-secondary {
+    @apply border border-board-border text-board-text px-4 py-2 rounded
+           hover:bg-board-panel transition-colors;
+  }
+  .input-field {
+    @apply bg-board-bg border border-board-border rounded px-3 py-2 text-board-text
+           focus:outline-none focus:border-board-accent w-full;
+  }
+}
